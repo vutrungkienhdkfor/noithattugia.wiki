@@ -6,7 +6,7 @@ Trên cương vị là một đơn vị thiết kế thic ông nội thất chun
 
 
 
-**=>>Bạn có thể tham khảo thêm mẫu**: [Nội thất chung cư hiện đại](https://noithattugia.com/thiet-ke-noi-that/thiet-ke-noi-that-chung-cu/)
+=>>Bạn có thể tham khảo thêm mẫu: [Nội thất chung cư hiện đại](https://noithattugia.com/thiet-ke-noi-that/thiet-ke-noi-that-chung-cu/)
 
 ## Mẫu thiết kế nội thất chung cư 70m2 xu hướng mới nhất
 Xu hướng thiết kế nội thất chung cư mới nhất trong năm 2021 là thiết kế hiện địa phá cách. Đặc điệt trong năm nay tông màu yêu tích đang là nhưng tông màu như xanh lá, xanh đen... Tạo không gian đơn giản nhưng cực kỳ sang trọng.
